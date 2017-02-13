@@ -38,3 +38,7 @@
     mkdir /mnt/boot
     mount /dev/sda /mnt/boot
 ```
+* Install base packages
+```
+    pacstrap /mnt base
+```
