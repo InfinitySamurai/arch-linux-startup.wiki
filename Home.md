@@ -6,5 +6,5 @@
 
 * Set keyboard config 
 ```
-echo "KEYMAP=uk" >> /etc/vconsole.conf
+    echo "KEYMAP=uk" >> /etc/vconsole.conf
 ```
