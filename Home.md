@@ -4,4 +4,6 @@
 ### Steps taken to setup Arch
 
 
-* Set keyboard config ```echo "KEYMAP=uk" >> /etc/vconsole.conf```
+* Set keyboard config ```
+echo "KEYMAP=uk" >> /etc/vconsole.conf
+```
