@@ -31,7 +31,7 @@
 ```
 * Mount the filesystem
 ```
-    mount /dev/sda
+    mount /dev/sda /mnt
 ```
 * Mount a boot system (not sure what this is)
 ```
@@ -41,4 +41,29 @@
 * Install base packages
 ```
     pacstrap /mnt base
+```
+* Do something, I don't know what this is (adds some information to the file system for mounting?)
+```
+    genfstab -U /mnt >> /mnt/etc/fstab
+```
+* Change to root of the newly created system
+```
+    arch-chroot /mnt
+```
+* Update new filesystems time
+```
+    ln -sf /usr/share/zoneinfo/Region/City /etc/localtime
+```
+* Set hardware clock to the systems to clock
+```
+    hwclock --systohc
+```
+* Uncomment lines in `/etc/locale.gen` for en_US and en_AU for UTF-8
+* Then generate the locales or something
+```
+    locale-gen
+```
+* Create a hostname
+```
+    echo "hostname" >> /etc/hostname
 ```
