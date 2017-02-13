@@ -3,6 +3,7 @@
 
 ### Steps taken to setup Arch
 
+#### Warning - file system shouldn't take up everything otherwise grub loader won't work
 
 * Set keyboard config 
 ```
@@ -66,4 +67,16 @@
 * Create a hostname
 ```
     echo "hostname" >> /etc/hostname
+```
+* Add hostname to hosts as well
+```
+    echo "127.0.0.1 <hostname>.localdomain localhost
+```
+* Set root password with passwd
+* install grub package
+* install intel-ucode
+* set grub target and update config
+```
+    grub-install --target=i386-pc /dev/sda
+    grub-mkconfig -o /boot/grub/grub.cfg
 ```
