@@ -1,4 +1,4 @@
-##Welcome to the arch-linux-startup wiki!##
+## Welcome to the arch-linux-startup wiki! ##
 
 ### Steps taken to setup Arch ###
 
