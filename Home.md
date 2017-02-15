@@ -4,14 +4,10 @@
 ### Steps taken to setup Arch
 
 #### Warning - file system shouldn't take up everything otherwise grub loader won't work
-
+* run cfdisk to assign 3 partitions: root (for boot, 20G), swap space (2XRam amount) and the rest for third
 * Set keyboard config 
 ```
     echo "KEYMAP=uk" >> /etc/vconsole.conf
-```
-* Turn off dhcp (just for VM)
-```
-    systemctl stop dhcpcd@<tab>
 ```
 * Check time and date is correct through internet
 ```
@@ -26,26 +22,30 @@
 ```
     fdisk -l
 ```
-* Create the filesystem
+* Create the filesystems
 ```
-    mkfs.ext4 /dev/sda
+    mkfs.ext4 /dev/sda1
+    mkfs.ext4 /dev/sda5
 ```
-* Mount the filesystem
+* Create swap space
 ```
-    mount /dev/sda /mnt
+    mkswap /dev/sda2
+    swapon /dev/sda2
 ```
-* Mount a boot system (not sure what this is)
+* Mount the filesystems
 ```
-    mkdir /mnt/boot
-    mount /dev/sda /mnt/boot
+    mount /dev/sda1 /mnt
+    mkdir /mnt/home
+    mount /dev/sda5 /mnt/home
 ```
 * Install base packages
 ```
     pacstrap /mnt base
 ```
-* Do something, I don't know what this is (adds some information to the file system for mounting?)
+* Do something, I don't know what this is (adds some information to the file system for mounting?) and verify
 ```
     genfstab -U /mnt >> /mnt/etc/fstab
+    cat /mnt/etc/fstab
 ```
 * Change to root of the newly created system
 ```
