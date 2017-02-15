@@ -4,7 +4,11 @@
 ### Steps taken to setup Arch
 
 #### Warning - file system shouldn't take up everything otherwise grub loader won't work
-* run cfdisk to assign 3 partitions: root (for boot, 20G), swap space (2XRam amount) and the rest for third
+* run cfdisk to assign 4 partitions: 
+   * root (for core files, 20G)
+   * swap space (2XRam amount)
+   * bootloader (1Mb)
+   * Home filesystem (the rest)
 * Set keyboard config 
 ```
     echo "KEYMAP=uk" >> /etc/vconsole.conf
