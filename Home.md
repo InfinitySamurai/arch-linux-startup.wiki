@@ -74,7 +74,7 @@
 ```
 * Add hostname to hosts as well
 ```
-    echo "127.0.0.1 <hostname>.localdomain localhost >> /etc/hosts
+    echo "127.0.0.1 <hostname>.localdomain localhost" >> /etc/hosts
 ```
 * Set root password with passwd
 * install grub package
