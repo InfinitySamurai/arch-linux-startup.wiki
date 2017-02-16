@@ -1,7 +1,7 @@
 ## Welcome to the arch-linux-startup wiki!
 
 
-### Steps taken to setup Arch
+### Steps taken to setup initial Arch
 
 * run cfdisk to assign 4 partitions: 
    * root (for core files, 20G)
