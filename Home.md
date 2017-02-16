@@ -3,11 +3,10 @@
 
 ### Steps taken to setup Arch
 
-#### Warning - file system shouldn't take up everything otherwise grub loader won't work
 * run cfdisk to assign 4 partitions: 
    * root (for core files, 20G)
    * swap space (2XRam amount)
-   * bootloader (1Mb)
+   * bootloader (2Mb)
    * Home filesystem (the rest)
 * Set keyboard config 
 ```
@@ -64,7 +63,7 @@
     hwclock --systohc
 ```
 * Uncomment lines in `/etc/locale.gen` for en_US and en_AU for UTF-8
-* Then generate the locales or something
+* Then generate the locales
 ```
     locale-gen
 ```
