@@ -24,3 +24,17 @@
     Address=192.168.1.2
     Gateway=192.168.1.1
 ```
+* Update mirrors to be better sorted
+```
+    cp /etc/pacman.d/mirrorlist /etc/pacman.d/mirrorlist.backup
+    rankmirrors -n 10 /etc/pacman.d/mirrorlist.backup > /etc/pacman.d/mirrorlist
+```
+* install gnome and xorg-server
+```
+    sudo pacman -S xorg-server gnome
+```
+* create new user
+```
+    useradd -m russell
+    passwd russell
+```
