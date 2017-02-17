@@ -29,6 +29,10 @@
     cp /etc/pacman.d/mirrorlist /etc/pacman.d/mirrorlist.backup
     rankmirrors -n 10 /etc/pacman.d/mirrorlist.backup > /etc/pacman.d/mirrorlist
 ```
+* install video drivers
+```
+    sudo pacman -S nvidia
+```
 * install gnome and xorg-server
 ```
     sudo pacman -S xorg-server gnome
@@ -38,3 +42,6 @@
     useradd -m russell
     passwd russell
 ```
+* enable the gdm service for gnome
+```
+    systemctl enable gdm.service
