@@ -80,3 +80,11 @@
     grub-install --target=i386-pc /dev/sda
     grub-mkconfig -o /boot/grub/grub.cfg
 ```
+* It's also a good idea to install vim and sudo at this point too
+```
+    pacman -S vim sudo
+```
+* And use visduo to append the following line to the sudoers file
+```
+    russell ALL=(ALL) ALL
+```
