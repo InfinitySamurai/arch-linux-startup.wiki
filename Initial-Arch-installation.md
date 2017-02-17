@@ -1,9 +1,9 @@
 ### Steps taken to setup initial Arch
 
 * run cfdisk to assign 4 partitions: 
-   * root (for core files, 20G)
+   * bootloader (2Mb) (set type to BIOS boot)
+   * root (for core files, 10-20G)
    * swap space (2XRam amount)
-   * bootloader (2Mb)
    * Home filesystem (the rest)
 * Set keyboard config 
 ```
