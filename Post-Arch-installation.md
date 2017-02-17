@@ -16,3 +16,11 @@
     systemctl enable systemd-networkd.system
     systemctl enable systemd-resolved.system
 ```
+* create/edit /etc/systemd/networkd/50-wires.network
+```
+    [Match]
+    Name=enp6s0
+    [Network]
+    Address=192.168.1.2
+    Gateway=192.168.1.1
+```
