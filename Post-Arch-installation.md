@@ -42,6 +42,11 @@
     useradd -m russell
     passwd russell
 ```
+* configure nvidia
+```
+    sudo nvidia-xconfig
+```
 * enable the gdm service for gnome
 ```
     systemctl enable gdm.service
+```
