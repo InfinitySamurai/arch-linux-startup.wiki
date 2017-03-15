@@ -40,7 +40,7 @@
 ```
 * Install base packages
 ```
-    pacstrap /mnt base
+    pacstrap /mnt base base-devel
 ```
 * Do something, I don't know what this is (adds some information to the file system for mounting?) and verify
 ```
